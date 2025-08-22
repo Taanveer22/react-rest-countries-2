@@ -1,0 +1,25 @@
+.container{
+  display : grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap : 10px;
+}
+
+.visited-card{
+  background-color: lightgreen;
+}
+
+.not-visited-card{
+  background-color: tomato;
+}
+
+.traveled-countries-container li{
+  color: green;
+  font-size: medium;
+  font-weight: bold;
+}
+
+.flag-container img{
+  width: 100px;
+  height: 40px;
+  margin : 5px;
+}
