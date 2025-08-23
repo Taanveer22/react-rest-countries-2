@@ -52,7 +52,6 @@ const AllCountries = () => {
           ></Country>
         ))}
       </div>
-     
     </div>
   );
 };

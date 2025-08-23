@@ -10,7 +10,6 @@ const Country = ({ data, handleTraveled, handleExploredFlags }) => {
     // setVisited(true);
     setVisited(!visited);
   };
-
   return (
     <div className={`card ${visited ? "visited-card" : "not-visited-card"}`}>
       <img src={data.flag} style={{ width: "300px", height: "150px" }} />
@@ -21,6 +20,8 @@ const Country = ({ data, handleTraveled, handleExploredFlags }) => {
       >
         Name : {data.name}
       </h3>
+      <p>Area : {data.area}</p>
+      <p>Population : {data.population}</p>
       <p>Capital : {data.capital}</p>
       <p>Language : {data.language.name}</p>
       <button onClick={handleVisited}>
