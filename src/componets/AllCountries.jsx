@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import Country from "./Country";
 import "./AllCountriesStyle.css";
 
+
 const AllCountries = () => {
   const [countries, setCountries] = useState([]);
   const [traveledCountries, setTraveledCountries] = useState([]);
@@ -51,6 +52,7 @@ const AllCountries = () => {
           ></Country>
         ))}
       </div>
+     
     </div>
   );
 };

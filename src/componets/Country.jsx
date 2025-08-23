@@ -1,9 +1,10 @@
 import "./CountryStyle.css";
+import CountryDescription from "./CountryDescription";
 import { useState } from "react";
 const Country = ({ data, handleTraveled, handleExploredFlags }) => {
   // console.log(data);
   // console.log(handleTraveled);
-  console.log(handleExploredFlags);
+  // console.log(handleExploredFlags);
   const [visited, setVisited] = useState(false);
   const handleVisited = () => {
     // setVisited(true);
@@ -22,8 +23,6 @@ const Country = ({ data, handleTraveled, handleExploredFlags }) => {
       </h3>
       <p>Capital : {data.capital}</p>
       <p>Language : {data.language.name}</p>
-      <p>Currency : {data.currency.name}</p>
-      <p>Dialing Code : {data.dialling_code}</p>
       <button onClick={handleVisited}>
         {visited ? "visited" : "not visited"}
       </button>{" "}
@@ -33,7 +32,16 @@ const Country = ({ data, handleTraveled, handleExploredFlags }) => {
       <br /> <br />
       <button onClick={() => handleTraveled(data)}>mark as traveled</button>
       <br /> <br />
-      <button onClick={()=> handleExploredFlags(data)}>mark as explored flag</button>
+      <button onClick={() => handleExploredFlags(data)}>
+        mark as explored flag
+      </button>
+      <hr></hr>
+      {/* props drilling multi level */}
+      <CountryDescription
+        data={data}
+        handleTraveled={handleTraveled}
+        handleExploredFlags={handleExploredFlags}
+      ></CountryDescription>
     </div>
   );
 };
